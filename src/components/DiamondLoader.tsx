@@ -56,14 +56,14 @@ interface DiamondLoaderProps {
   quickMode?: boolean // Add quick mode for navigation
 }
 
-export default function DiamondLoader({ onLoadComplete, quickMode = false }: DiamondLoaderProps) {
+export default function DiamondLoader({ onLoadComplete }: DiamondLoaderProps) {
   useEffect(() => {
     const timer = setTimeout(() => {
       onLoadComplete?.()
-    }, quickMode ? 800 : 3500) // Quick mode for navigation, full time for initial
+    }, 3500) // Complete after 3.5 seconds
 
     return () => clearTimeout(timer)
-  }, [onLoadComplete, quickMode])
+  }, [onLoadComplete])
 
   return (
     <div className="fixed inset-0 z-50 bg-background flex items-center justify-center">

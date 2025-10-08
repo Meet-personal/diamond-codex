@@ -56,7 +56,7 @@ export function LoadingProvider({ children }: LoadingProviderProps) {
       setIsLoading(true)
       const timer = setTimeout(() => {
         setIsLoading(false)
-      }, 800) // Much faster for navigation
+      }, 2000) // Show custom loading for navigation (shorter than initial)
       
       return () => clearTimeout(timer)
     }
