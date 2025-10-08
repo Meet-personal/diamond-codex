@@ -167,7 +167,15 @@ export default function Home() {
               <span className="font-serif font-bold">The Diamond Codex</span>
             </div>
             <p className="text-sm text-muted-foreground text-center">
-              Free, unbiased diamond education for everyone. © 2024 The Diamond Codex
+              Free, unbiased diamond education for everyone. © 2025 Built by{" "}
+              <a 
+                href="https://myportfolio-infos.netlify.app/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-primary hover:underline font-medium"
+              >
+                Meet Kinkhabwala
+              </a>
             </p>
           </div>
         </div>
